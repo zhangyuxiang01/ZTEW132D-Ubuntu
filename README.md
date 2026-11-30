@@ -6,7 +6,7 @@
   <img src="assets/board-bare.jpg" width="700" alt="W132D 主板">
 </p>
 
-<p align="center"><sub>同一块板的原厂状态：散热片、eMMC、Wi-Fi 模块与四个 USB 口的位置对照</sub></p>
+<p align="center"><sub>原厂状态：eMMC、Wi-Fi 模块与四个 USB 口的位置对照</sub></p>
 
 ### 特点
 
